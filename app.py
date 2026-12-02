@@ -135,8 +135,8 @@ st.markdown(
 #   2. Mapping & GIS Reports
 # ------------------------------------------------------------------------------
 KNOWN_PAGE_META = {
-    "guest": ("Guest Data", "🚙", "arrivals"),
-    "arrival": ("Guest Arrivals", "🚙", "arrivals"),
+    "guest": ("Guest Data", "🚐", "arrivals"),
+    "arrival": ("Guest Arrivals", "🚌", "arrivals"),
     "speed": ("Speed Tracker Reports", "⚡", "arrivals"),
     "weather": ("Weather Summary", "🌦️", "arrivals"),
     "rainfall": ("Weather Summary", "🌦️", "arrivals"),
@@ -146,8 +146,10 @@ KNOWN_PAGE_META = {
     "fence": ("Camps & MEP Fences", "🏕️", "mapping"),
     "wildlife": ("Wildlife Sightings Maps", "🗺️", "mapping"),
     "sighting": ("Wildlife Sightings Maps", "🗺️", "mapping"),
+    "game": ("Game Drive Tracks", "🚙", "mapping"),
+    "drive": ("Game Drive Tracks", "🚙", "mapping"),
     "patrol": ("Patrol Tracks Maps", "🛰️", "mapping"),
-    "track": ("Patrol Tracks Maps", "🛰️", "mapping"),
+    "track": ("Game Drive Tracks", "🚙", "mapping"),
     "map": ("GIS Maps", "🗺️", "mapping"),
 }
 
